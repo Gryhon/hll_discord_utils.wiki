@@ -5,7 +5,7 @@
 CRCON is mainly designed and developed for PC gamers. For example, it is not possible for console players to use a keyboard to enter data in the chat window. This tool framework is mainly aimed at console players.
 
 <a href="https://discord.gg/wrtb">
-  <img src="[Assets/wrtb.png](https://github.com/Gryhon/hll_discord_utils/blob/public/Assets/wrtb.png)" alt="[Alt-Text](https://discord.gg/wrtb)" height="120">
+  <img src="[https://github.com/Gryhon/hll_discord_utils/blob/public/Assets/wrtb.png]" alt="[Alt-Text](https://discord.gg/wrtb)" height="120">
 </a>
 
 Connect with us on Discord for feedback, troubleshooting, and update information: https://discord.gg/wrtb
