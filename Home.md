@@ -14,7 +14,7 @@ Connect with us on Discord for feedback, troubleshooting, and update information
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/gryhon)
 ## Content
 
-- [Features](#features)
+- Features
   - [Map Vote](#vote-map)
   - [Adaptive Level Cap](#adaptive-level-cap)
   - [Server Balance](#server-balance)
