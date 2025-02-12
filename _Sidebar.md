@@ -1,6 +1,6 @@
 # HLL Discord Utils
 
-* [Wiki home](https://github.com/Gryhon/hll_discord_utils/wiki/Hell-Let-Loose-(HLL)-discord-utilities)
+* [Wiki home](https://github.com/Gryhon/hll_discord_utils/wiki)
 
 - Features
   - [Map Vote](https://github.com/Gryhon/hll_discord_utils/wiki/Map-Vote)
