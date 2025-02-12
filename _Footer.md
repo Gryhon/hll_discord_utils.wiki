@@ -1,1 +1,1 @@
-Wiki - Hell Let Loose (HLL) discord utilitiesWiki / [Home](https://github.com/Gryhon/hll_discord_utils/wiki)
+Wiki - Hell Let Loose (HLL) discord utilities / [Home](https://github.com/Gryhon/hll_discord_utils/wiki)
