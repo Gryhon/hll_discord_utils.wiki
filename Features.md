@@ -1,4 +1,4 @@
-# 1. Editing Adaptive Level Cap
+# 2. Adaptive Level Cap
 
 ### Description:
 
@@ -42,7 +42,7 @@ Below you will find an excerpt from the overall configuration, which is reduced 
 ```
 [Jump to the top](https://github.com/Gryhon/hll_discord_utils/wiki/Features)
 
-# 2. Server Status
+# 3. Server Status
 
 ### Description:
 
@@ -83,3 +83,4 @@ Below you will find an excerpt from the overall configuration, which is reduced 
     # ...
 }
 ```
+[Jump to the top](https://github.com/Gryhon/hll_discord_utils/wiki/Features)
