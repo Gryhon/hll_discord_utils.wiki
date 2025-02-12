@@ -1,5 +1,3 @@
-### Vote Map
-
 The main reason for developing this tool set is to provide the map vote function for console players. 
 
 - A random selection of maps will be created and made available as a poll in a Discord channel.
@@ -19,12 +17,11 @@ The main reason for developing this tool set is to provide the map vote function
 
 #### Example:
 
-<div style="display: flex; justify-content: space-around; align-items: center;">
-  <img src="https://github.com/Gryhon/hll_discord_utils/tree/public/Assets/discord_vote.png" alt="Logo" width="250">
-  <img src="https://github.com/Gryhon/hll_discord_utils/tree/public/Assets/ingame_vote_start.png" alt="Logo" width="250">
-  <img src="https://github.com/Gryhon/hll_discord_utils/tree/public/Assets/ingame_vote_now.png" alt="Logo" width="250">
-</div>
+         
+<img src="https://github.com/Gryhon/hll_discord_utils/blob/public/Assets/discord_vote.png" width="250">
+<img src="https://github.com/Gryhon/hll_discord_utils/blob/public/Assets/ingame_vote_start.png" width="250">
+<img src="https://github.com/Gryhon/hll_discord_utils/blob/public/Assets/ingame_vote_now.png" width="250">
 
-<div style="text-align: left; margin-left: 15px; margin-top: 50px">
-  <img src="https://github.com/Gryhon/hll_discord_utils/tree/public/Assets/voter_registration.png" alt="Logo" width="300">
-</div>
+
+
+<img src="https://github.com/Gryhon/hll_discord_utils/tree/public/Assets/voter_registration.png" alt="Logo" width="300">
