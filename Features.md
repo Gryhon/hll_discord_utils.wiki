@@ -40,6 +40,7 @@ Below you will find an excerpt from the overall configuration, which is reduced 
     # ...
 }
 ```
+[Jump to the top](https://github.com/Gryhon/hll_discord_utils/wiki/Features)
 
 # 2. Server Status
 
