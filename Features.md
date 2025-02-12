@@ -1,4 +1,4 @@
-# Editing Adaptive Level Cap
+# 1. Editing Adaptive Level Cap
 
 ### Description:
 
@@ -39,7 +39,7 @@ Below you will find an excerpt from the overall configuration, which is reduced 
 }
 ```
 
-# Server Status
+# 2. Server Status
 
 ### Description:
 
