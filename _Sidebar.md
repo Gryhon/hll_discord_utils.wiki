@@ -18,3 +18,6 @@
   - [Start Docker container](#5-start-the-docker-contaner)
   - [Update the repository](#6-update-the-the-repository)
   - [Useful commands](#7-useful-commands)
+
+- Update Software
+  - [v1.0.0 -> v1.1.0] ()
