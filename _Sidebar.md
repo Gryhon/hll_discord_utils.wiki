@@ -1,6 +1,6 @@
 # HLL Discord Utils
 
-[home](https://github.com/Gryhon/hll_discord_utils/wiki)
+[Home](https://github.com/Gryhon/hll_discord_utils/wiki)
 
 - Features
   - [Map Vote](https://github.com/Gryhon/hll_discord_utils/wiki/Map-Vote)
