@@ -1,4 +1,4 @@
-# Hell Let Loose (HLL) discord utilities
+**Content**
 
 [Home](https://github.com/Gryhon/hll_discord_utils/wiki)
 
