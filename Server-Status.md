@@ -18,7 +18,7 @@ With the help of this feature, basic information about your server is displayed,
 
 ***
 
-### Configuration
+### Configuration:
 
 > [!TIP]
 > Even if I repeat myself, each function runs independently and can be used separately.
