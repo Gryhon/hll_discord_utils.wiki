@@ -1,4 +1,4 @@
-**Description**
+### Description:
 
 With the help of this feature, basic information about your server is displayed, such as:
   - Display of the current map
@@ -10,7 +10,7 @@ With the help of this feature, basic information about your server is displayed,
 
 ***
 
-**Example Screenshot**
+### Example Screenshot:
 
 <div style="display: flex; justify-content: center;">
   <img src="https://github.com/Gryhon/hll_discord_utils/blob/public/Assets/server_status.png" alt="Logo" width="400">
@@ -18,7 +18,10 @@ With the help of this feature, basic information about your server is displayed,
 
 ***
 
-**Configuration**
+### Configuration
+
+> [!TIP]
+> Even if I repeat myself, each function runs independently and can be used separately.
 
 Below you will find an excerpt from the overall configuration, which is reduced to the function of the server status.
 
