@@ -5,7 +5,7 @@
 - Features
   - [Map Vote](https://github.com/Gryhon/hll_discord_utils/wiki/Features#vote-map)
   - [Adaptive Level Cap](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#adaptive-level-cap)
-  - [Server Balance]()
+  - [Server Balance](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#server-balance)
   - [Server Status](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#Server-Status)
   - [Map Rotation]()
   - [Artillery Calculator](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#artillery-calculator)
