@@ -22,4 +22,4 @@ sudo docker compose up -d
 ```
 
 Read here to setup the new configuration items:
-  - [Player Registration] (https://github.com/Gryhon/hll_discord_utils/wiki/Features#configuration-6)
+  - [Player Registration](https://github.com/Gryhon/hll_discord_utils/wiki/Features#configuration-6)
