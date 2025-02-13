@@ -2,7 +2,8 @@
 
 ### Description:
 
-The main reason for developing this tool set is to provide the map vote function for console players. 
+> [!Note] 
+> The main reason for developing this tool set is, to provide the `"map vote function"` for console players.
 
 - A random selection of maps will be created and made available as a poll in a Discord channel.
 - The random generator can be controlled within limits.
@@ -38,7 +39,7 @@ The main reason for developing this tool set is to provide the map vote function
 
 > [!TIP]
 > Even if I repeat myself, each function runs independently and can be used separately.<br>
-> --> _For using enhanced features dependencies might be necessary._ <--
+> --> _For using enhanced features, dependencies might be necessary._ <--
 
 ```yml
 {
