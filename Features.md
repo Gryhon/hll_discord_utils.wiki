@@ -56,7 +56,7 @@
 
      "map_vote": [{
                 "enabled": false,              # enable this feature true / false
-                "dryrun": false,               # run this feature without impact to players
+                "dryrun": false,               # run this feature without impact to the game or players
                 "activate_vote": 1,            # minimum player count to enforce the map vote
                 "dectivate_vote": 0,           # deactivate map vote when player count drops below
                 "vote_channel_id": 0,          # You discord channel id where the vote shall happens
