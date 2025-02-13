@@ -294,7 +294,7 @@ Below you will find an excerpt from the overall configuration, which is reduced 
     # ...
 
       "register_player": [{
-        "enabled": true,         # enable this feature true / false
+        "enabled": false,         # enable this feature true / false
         "verify_ingame": false   # enable the in-game validation
       }]
 
