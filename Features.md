@@ -169,3 +169,94 @@ Below you will find an excerpt from the overall configuration, which is reduced 
 }
 ```
 [Jump to the top](https://github.com/Gryhon/hll_discord_utils/wiki/Features)
+
+# Map Rotation
+- Display of the current map rotation
+
+***
+
+### Example Screenshot:
+
+<div style="text-align: left; margin-left: 50px">
+  <img src="Assets/map_rotation.png" alt="Logo" width="250">
+</div>
+
+### Configuration:
+
+> [!TIP]
+> Even if I repeat myself, each function runs independently and can be used separately.
+
+Below you will find an excerpt from the overall configuration, which is reduced to the function of the server status.
+
+[Jump to the top](https://github.com/Gryhon/hll_discord_utils/wiki/Features)
+
+***
+
+# Comfort Functions
+
+- I would like to address a message to one fraction or both fractions. The existing function is too cumbersome for me.
+  - You can send a broadcast message to one or both fractions with predifined messages like `Please balance the server` or `Server will be closed after this game`.
+  - Additionally it is possible to send free text.
+- For artillery player I added a mil calculator.
+
+***
+
+### Example Screenshot:
+
+<div style="text-align: left; margin-left: 50px">
+  <img src="Assets/broadcast_message.png" alt="Logo" width="400">
+</div>
+
+### Example for mil calculator:
+<div style="display: flex; justify-content: space-around; align-items: center;">
+  <img src="Assets/mil_calculator_fraction.png" alt="Logo" width="400">
+  <img src="Assets/mil_calculator_result.png" alt="Logo" width="400">
+</div>
+
+***
+
+### Configuration:
+
+> [!TIP]
+> Even if I repeat myself, each function runs independently and can be used separately.
+
+Below you will find an excerpt from the overall configuration, which is reduced to the function of the server status.
+
+[Jump to the top](https://github.com/Gryhon/hll_discord_utils/wiki/Features)
+
+***
+
+# Artillery Calculator
+
+
+# Name Change Registration _(under construction)_ :bangbang:
+
+The `name_change_registration` section controls the Discord nickname registration and formatting feature:
+
+- `enabled`: Master switch for the entire feature
+- `t17_number`: Controls T17 number requirements and display
+- `clan_tag`: Controls clan tag formatting and restrictions
+- `emojis`: Controls emoji usage in nicknames
+- `roles`: Configure role assignments for registered users
+- `notifications`: Configure notification settings for registration events
+
+Make sure to replace the role_id and channel_id values with your Discord server's specific IDs.
+
+***
+
+### Example Screenshot:
+
+ToDo
+
+***
+
+### Configuration:
+
+> [!TIP]
+> Even if I repeat myself, each function runs independently and can be used separately.
+
+Below you will find an excerpt from the overall configuration, which is reduced to the function of the server status.
+
+[Jump to the top](https://github.com/Gryhon/hll_discord_utils/wiki/Features)
+
+***
