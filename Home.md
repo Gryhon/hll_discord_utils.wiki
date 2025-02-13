@@ -15,7 +15,7 @@ Connect with us on Discord for feedback, troubleshooting, and update information
 
 ### General
 
-CRCON is mainly designed and developed for PC gamers. For example, it is not possible for console players to use a keyboard to enter data in > the chat window. This tool framework is mainly aimed at console players.
+CRCON is mainly designed and developed for PC gamers. For example, it is not possible for console players to use a keyboard to enter data in  the chat window. This tool framework is mainly aimed at console players.
 
 > [!Note] 
 > The main reason for developing this tool set is, to provide the `"map vote function"` for console players.<br>
