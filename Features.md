@@ -258,11 +258,13 @@ Below you will find an excerpt from the overall configuration, which is reduced 
 ```yml
 {
     # ...
+
       "artillery_calculator": [{
          "enabled": false,            # enable this feature true / false
          "interval": 100,             # Interval to be used for calculating the in-game table. 
          "in_game_messages": true     # enable in-game messages (showing the calculated table)
       }]
+
     # ...
 }
 ```
