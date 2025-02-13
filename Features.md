@@ -271,6 +271,50 @@ Below you will find an excerpt from the overall configuration, which is reduced 
 
 [Jump to the top](https://github.com/Gryhon/hll_discord_utils/wiki/Features)
 
+***
+
+# Player registration
+
+### Description:
+
+#### Key Features: 
+  - Connect the Discord user with the T17 account
+  - (optional) Generate an in-game message for player validation. 
+    - Enter the provided number in Discord to complete the registration.
+
+***
+
+### Example Screenshot:
+
+ToDo
+
+***
+
+### Configuration:
+
+> [!TIP]
+> Even if I repeat myself, each function runs independently and can be used separately. <br>
+> --> _For using enhanced features, `Player registration` feature might be necessary!_ <--
+
+Below you will find an excerpt from the overall configuration, which is reduced to the function of the <TBD>.
+
+```yml
+{
+    # ...
+
+      "register_player": [{
+        "enabled": true,         # enable this feature true / false
+        "verify_ingame": false   # enable the in-game validation
+      }]
+
+    # ...
+}
+```
+
+[Jump to the top](https://github.com/Gryhon/hll_discord_utils/wiki/Features)
+
+***
+
 
 # Name Change Registration _(under construction)_ :bangbang:
 
