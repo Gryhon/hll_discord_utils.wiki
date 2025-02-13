@@ -8,6 +8,7 @@
   - [Server Balance]()
   - [Server Status](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#Server-Status)
   - [Map Rotation]()
+  - [Artillery Calculator](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#artillery-calculator)
   - [Comfort Functions]()
 
 - Installation
