@@ -7,6 +7,7 @@
 
 #### Key features:
 - A random selection of maps will be created and made available as a poll in a Discord channel.
+- The current map rotation is saved before the map vote starts and the previous rotation is restored once the vote stops.
 - The random generator can be controlled within limits.
   - You can determine which type of maps should be played (e.g. warfare, control, offensive).
   - You can determine how many day or night maps should be offered
@@ -14,12 +15,10 @@
   - You can determine how many maps from a certain pool should always be offered. This is particularly interesting if there is a new map that you would like to play more often.
   - It is also possible to select a number of maps from a wildcard list. (e.g. control or offensive). These are offered in addition to the previously selected cards.
   - It is configurable from what number of players, the vote is available and when with how many players it is deactivated. This hysteresis avoids toggling the vote function.
-
   - The interval at which a reminder is sent to the players can be set.
-
 - The intermediate vote result is presented as a message in the game
-
 - You can pause and resume the election with a discord command. This could be usefull, if you are prepare a clan ware and you would like to pause the vote function during the cw.
+
 
 #### Enhanced features:
 
