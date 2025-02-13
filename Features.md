@@ -124,6 +124,19 @@ Below you will find an excerpt from the overall configuration, which is reduced 
 
 ***
 
+### Server Balance
+- Display of the balance of both sides.
+  - Comparison of the players score in relation to level cluster
+  - Level clusters are configurable
+  - A level cluster receives a certain combat value, which is included in a higher-level balance calculation.
+
+#### Example:
+<div style="text-align: left; margin-left: 50px">
+  <img src="Assets/serer_balance.png" alt="Logo" width="250">
+</div>
+
+***
+
 # Server Status
 
 ### Description:
@@ -187,18 +200,6 @@ Below you will find an excerpt from the overall configuration, which is reduced 
 
 ***
 
-### Server Balance
-- Display of the balance of both sides.
-  - Comparison of the players score in relation to level cluster
-  - Level clusters are configurable
-  - A level cluster receives a certain combat value, which is included in a higher-level balance calculation.
-
-#### Example:
-<div style="text-align: left; margin-left: 50px">
-  <img src="Assets/serer_balance.png" alt="Logo" width="250">
-</div>
-
-***
 
 # Comfort Functions
 
