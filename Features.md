@@ -46,14 +46,14 @@
     # ...
 
      "map_vote": [{
-                "enabled": false,
-                "dryrun": false,
-                "activate_vote": 1,
-                "dectivate_vote": 0,
-                "vote_channel_id": 0,
-                "reminder": 20,
-                "stealth_vote": false,
-                "max_reminders_per_game": 0,
+                "enabled": false,              # enable this feature true / false
+                "dryrun": false,               # run this feature without impact to players
+                "activate_vote": 1,            # minimum player count to enforce the map vote
+                "dectivate_vote": 0,           # deactivate map vote when player count drops below
+                "vote_channel_id": 0,          # You discord channel id where the vote shall happens
+                "reminder": 20,                # Time in Minutes when a reminder shall be displayed in game
+                "stealth_vote": false,         # Disable all in game messages, only vote on discord is available
+                "max_reminders_per_game": 0,   # Setup how many reminder shall be shown ingame
                 "vote_header": "Vote for the nextmap on <your discord>",
                 "map_pool": [{
                     "day": 0,
@@ -103,7 +103,7 @@ Below you will find an excerpt from the overall configuration, which is reduced 
     # ...
 
     "auto_level": [{
-      "enabled": false,          # enable this function true / false
+      "enabled": false,          # enable this feature true / false
       "dryrun": false,           # run this feature without impact to players
       "min_level": 50,           # min level which is needed when player count is reached
       "allow_vips": true,        # VIPs independently of their level can join
@@ -151,7 +151,7 @@ Below you will find an excerpt from the overall configuration, which is reduced 
     # ...
 
     "server_status": [{
-      "enabled": false,    # enable this function true / false
+      "enabled": false,    # enable this feature true / false
       "webhook": ""        # url to your discord webhook
     }]
 
