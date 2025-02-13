@@ -122,6 +122,8 @@ Below you will find an excerpt from the overall configuration, which is reduced 
 ```
 [Jump to the top](https://github.com/Gryhon/hll_discord_utils/wiki/Features)
 
+***
+
 # Server Status
 
 ### Description:
@@ -133,8 +135,6 @@ With the help of this feature, basic information about your server is displayed,
   - Total amount of player
   - Time Remaining
   - Sector control
-
-***
 
 ### Example Screenshot:
 
@@ -184,6 +184,19 @@ Below you will find an excerpt from the overall configuration, which is reduced 
 Below you will find an excerpt from the overall configuration, which is reduced to the function of the server status.
 
 [Jump to the top](https://github.com/Gryhon/hll_discord_utils/wiki/Features)
+
+***
+
+### Server Balance
+- Display of the balance of both sides.
+  - Comparison of the players score in relation to level cluster
+  - Level clusters are configurable
+  - A level cluster receives a certain combat value, which is included in a higher-level balance calculation.
+
+#### Example:
+<div style="text-align: left; margin-left: 50px">
+  <img src="Assets/serer_balance.png" alt="Logo" width="250">
+</div>
 
 ***
 
