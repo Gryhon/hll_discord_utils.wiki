@@ -5,7 +5,7 @@
 > [!Note] 
 > The main reason for developing this tool set is, to provide the `"map vote function"` for console players.
 
-### Key features:
+#### Key features:
 - A random selection of maps will be created and made available as a poll in a Discord channel.
 - The random generator can be controlled within limits.
   - You can determine which type of maps should be played (e.g. warfare, control, offensive).
@@ -21,7 +21,7 @@
 
 - You can pause and resume the election with a discord command. This could be usefull, if you are prepare a clan ware and you would like to pause the vote function during the cw.
 
-### Enhanced features:
+#### Enhanced features:
 
 > [!Important] 
 > `Player registration` feature might be necessary!
@@ -30,10 +30,6 @@
 - If you need or want to restart the docker container, it has no effect on the existing vote.<br> :information_source: When the container is restarted, the existing vote is evaluated and will be used.
 - There is also a Dry Run function that allows you to try out the function without involving all players in the game.
 
-
-
-***
-
 ### Example Screenshot:
 
 <div style="display: flex; justify-content: space-around; align-items: center;">
@@ -41,8 +37,6 @@
   <img src="https://github.com/Gryhon/hll_discord_utils/blob/public/Assets/ingame_vote_start.png" alt="Logo" width="250">
   <img src="https://github.com/Gryhon/hll_discord_utils/blob/public/Assets/ingame_vote_now.png" alt="Logo" width="250">
 </div>
-
-***
 
 ### Configuration:
 
@@ -82,6 +76,8 @@
 ```
 
 [Jump to the top](https://github.com/Gryhon/hll_discord_utils/wiki/Features)
+
+***
 
 # Adaptive Level Cap
 
