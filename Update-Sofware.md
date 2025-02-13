@@ -8,7 +8,7 @@
 
 > [!Caution]
 > Docker container update required!<br>
-> The current docker container must must be removed by the commands below!
+> The current docker container must be removed by the commands below!
 
 > [!Note]
 > The configuration will be changed. A backup of the original configuration is automatically created.
