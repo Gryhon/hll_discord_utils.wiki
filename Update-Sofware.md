@@ -1,3 +1,9 @@
+# General
+> [!Note]
+> When performing an update, always proceed step by step, upgrading only to the next higher version each time. Skipping multiple versions has not been tested and is therefore not supported!
+
+***
+
 # Update from -> v1.0.0 to v1.1.0
 
 > [!Caution]
@@ -21,5 +27,5 @@ sudo docker compose up -d
 
 ```
 
-Read here to setup the new configuration items:
-  - [Player Registration](https://github.com/Gryhon/hll_discord_utils/wiki/Features#configuration-6)
+Read the Change History!
+  - [v1.1.0]()
