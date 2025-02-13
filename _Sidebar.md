@@ -3,10 +3,10 @@
 [Home](https://github.com/Gryhon/hll_discord_utils/wiki)
 
 - Features
-  - [Map Vote](https://github.com/Gryhon/hll_discord_utils/wiki/Map-Vote)
-  - [Adaptive Level Cap](https://github.com/Gryhon/hll_discord_utils/wiki/Adaptive-Level-Cap)
+  - [Map Vote](https://github.com/Gryhon/hll_discord_utils/wiki/Features#vote-map)
+  - [Adaptive Level Cap](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#adaptive-level-cap)
   - [Server Balance]()
-  - [Server Status](https://github.com/Gryhon/hll_discord_utils/wiki/Server-Status)
+  - [Server Status](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#Server-Status)
   - [Map Rotation]()
   - [Comfort Functions]()
 
