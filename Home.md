@@ -23,6 +23,6 @@ CRCON is mainly designed and developed for PC gamers. For example, it is not pos
 
 > [!TIP]
 > Each feature (module) runs independently and can be used separately.<br>
-> --> _For using enhanced features, dependencies might be necessary._ <--
+> --> _For using enhanced features, dependencies between the moduls might be necessary._ <--
 
 
