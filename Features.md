@@ -234,7 +234,7 @@ Below you will find an excerpt from the overall configuration, which is reduced 
 - all fractions are supported
 
 ### Enhanced features:
-- In-game meter <-> MIL table can be displayed<br> :point_right: **Feature:** `Player registration` is needed :point_left:
+- Presentation o an in-game meter <-> MIL table related to the current entered distance<br> :point_right: **Feature:** `Player registration` is needed :point_left:
 
 > [!Important] 
 > `Player registration` feature might be necessary!
