@@ -24,7 +24,7 @@
 ### Enhanced features:
 
 > [!Important] 
-> `Player registration` module might be necessary!
+> `Player registration` feature might be necessary!
 
 - As a player, you can register so that you do not receive any further reminders in the game after the election.<br> :point_right: **Feature:** `Player registration` is needed :point_left:
 - If you need or want to restart the docker container, it has no effect on the existing vote.<br> :information_source: When the container is restarted, the existing vote is evaluated and will be used.
@@ -48,7 +48,7 @@
 
 > [!TIP]
 > Even if I repeat myself, each function runs independently and can be used separately.<br>
-> --> _For using enhanced features, `Player registration` module might be necessary!_ <--
+> --> _For using enhanced features, `Player registration` feature might be necessary!_ <--
 
 ```yml
 {
@@ -62,18 +62,19 @@
                 "vote_channel_id": 0,          # You discord channel id where the vote shall happens
                 "reminder": 20,                # Time in Minutes when a reminder shall be displayed in game
                 "stealth_vote": false,         # Disable all in game messages, only vote on discord is available
-                "max_reminders_per_game": 0,   # Setup how many reminder shall be shown ingame
-                "vote_header": "Vote for the nextmap on <your discord>",
+                "max_reminders_per_game": 0,   # Setup how many reminder shall be shown in-game
+                "vote_header": "Vote for the nextmap on <your discord>", # Your in-game message above the offered maps
                 "map_pool": [{
-                    "day": 0,
-                    "night": 0,
-                    "wildcard": 0,
-                    "enforce": 0,
-                    "battle_mode": [],
-                    "wildcard_mode": [],
-                    "enforced_maps": [],
-                    "blacklist_maps": [],
-                    "exclude_played_maps": 0
+                    "day": 0,                  # Number of offered day maps
+                    "night": 0,                # Number of offered night maps
+                    "wildcard": 0,             # Number of offered wildcared maps
+                    "enforce": 0,              # Number of offered enforced maps
+                    "battle_mode": [],         # List of game mode(s), of the default map pool [control, warfare, offensive]
+                    "wildcard_mode": [],       # List of game mode(s), from which a certain number 
+                                               # can be added as a wild card [control, warfare, offensive]
+                    "enforced_maps": [],       # List of maps, from which a certain number must always be offered.
+                    "blacklist_maps": [],      # List of maps that should not be offered under any circumstances.
+                    "exclude_played_maps": 0   # Number of past votes whose maps must not be offered again.
                 }]
 
     # ...
