@@ -273,7 +273,7 @@ Below you will find an excerpt from the overall configuration, which is reduced 
 
 ***
 
-# Player registration
+# Player Registration
 
 ### Description:
 
