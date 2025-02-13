@@ -7,7 +7,7 @@
 
 - A random selection of maps will be created and made available as a poll in a Discord channel.
 - The random generator can be controlled within limits.
-  - You can determine which type of cards should be played (e.g. warfare, control, offensive).
+  - You can determine which type of maps should be played (e.g. warfare, control, offensive).
   - You can determine how many day or night maps should be offered
   - You can create a blacklist of maps that should not be offered under any circumstances.
   - You can determine how many maps from a certain pool should always be offered. This is particularly interesting if there is a new map that you would like to play more often.
