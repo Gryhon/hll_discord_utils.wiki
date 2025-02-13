@@ -27,5 +27,4 @@ sudo docker compose up -d
 
 ```
 
-Read the Change History!
-  - [v1.1.0]()
+Read the Change History! [v1.1.0]()
