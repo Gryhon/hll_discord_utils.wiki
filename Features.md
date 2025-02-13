@@ -1,11 +1,11 @@
 # Vote Map
 
-### Description:
+### Description
 
 > [!Note] 
-> The main reason for developing this tool set is, to provide the `"map vote function"` for console players.
+> The main reason for developing this tool set is, to provide the `map vote function` for console players.
 
-#### Key features:
+#### Key features
 - A random selection of maps will be created and made available as a poll in a Discord channel.
 - The current map rotation is saved before the map vote starts and the rotation is restored once the vote stops.
 - The random generator can be controlled within limits.
@@ -19,17 +19,16 @@
 - The intermediate vote result is presented as a message in the game
 - You can pause and resume the election with a discord command. This could be usefull, if you are prepare a clan ware and you would like to pause the vote function during the cw.
 
-
-#### Enhanced features:
+#### Enhanced features
 
 > [!Important] 
 > `Player registration` feature might be necessary!
 
-- As a player, you can register so that you do not receive any further reminders in the game after the election.<br> :point_right: **Feature:** `Player registration` is needed :point_left:
+- As a player, you can register so that you do not receive any further reminders in the game after the election.<br> :point_right: `Player registration` is needed :point_left:
 - If you need or want to restart the docker container, it has no effect on the existing vote.<br> :information_source: When the container is restarted, the existing vote is evaluated and will be used.
 - There is also a Dry Run function that allows you to try out the function without involving all players in the game.
 
-### Example Screenshot:
+### Screenshot
 
 <div style="display: flex; justify-content: space-around; align-items: center;">
   <img src="https://github.com/Gryhon/hll_discord_utils/blob/public/Assets/discord_vote.png" alt="Logo" width="250">
@@ -37,38 +36,42 @@
   <img src="https://github.com/Gryhon/hll_discord_utils/blob/public/Assets/ingame_vote_now.png" alt="Logo" width="250">
 </div>
 
-### Configuration:
+### Configuration
 
 > [!TIP]
 > Even if I repeat myself, each function runs independently and can be used separately.<br>
 > --> _For using enhanced features, `Player registration` feature might be necessary!_ <--
+
+Below you will find an excerpt from the overall configuration, which is reduced to the function of the `Map Vote`.
 
 ```yml
 {
     # ...
 
      "map_vote": [{
-                "enabled": false,              # enable this feature true / false
-                "dryrun": false,               # run this feature without impact to the game or players
-                "activate_vote": 1,            # minimum player count to enforce the map vote
-                "dectivate_vote": 0,           # deactivate map vote when player count drops below
-                "vote_channel_id": 0,          # You discord channel id where the vote shall happens
-                "reminder": 20,                # Time in Minutes when a reminder shall be displayed in game
-                "stealth_vote": false,         # Disable all in game messages, only vote on discord is available
-                "max_reminders_per_game": 0,   # Setup how many reminder shall be shown in-game
-                "vote_header": "Vote for the nextmap on <your discord>", # Your in-game message above the offered maps
-                "map_pool": [{
-                    "day": 0,                  # Number of offered day maps
-                    "night": 0,                # Number of offered night maps
-                    "wildcard": 0,             # Number of offered wildcared maps
-                    "enforce": 0,              # Number of offered enforced maps
-                    "battle_mode": [],         # List of game mode(s), of the default map pool [control, warfare, offensive]
-                    "wildcard_mode": [],       # List of game mode(s), from which a certain number 
-                                               # can be added as a wild card [control, warfare, offensive]
-                    "enforced_maps": [],       # List of maps, from which a certain number must always be offered.
-                    "blacklist_maps": [],      # List of maps that should not be offered under any circumstances.
-                    "exclude_played_maps": 0   # Number of past votes whose maps must not be offered again.
-                }]
+        "enabled": false,              # enable this feature true / false
+        "dryrun": false,               # run this feature without impact to the game or players
+        "activate_vote": 1,            # minimum player count to enforce the map vote
+        "dectivate_vote": 0,           # deactivate map vote when player count drops below
+        "vote_channel_id": 0,          # You discord channel id where the vote shall happens
+        "reminder": 20,                # Time in Minutes when a reminder shall be displayed in game
+        "stealth_vote": false,         # Disable all in game messages, only vote on discord is available
+        "max_reminders_per_game": 0,   # Setup how many reminder shall be shown in-game
+                                       # Your in-game message above the offered maps
+        "vote_header": "Vote for the nextmap on <your discord>", 
+        "map_pool": [{
+            "day": 0,                  # Number of offered day maps
+            "night": 0,                # Number of offered night maps
+            "wildcard": 0,             # Number of offered wildcared maps
+            "enforce": 0,              # Number of offered enforced maps
+            "battle_mode": [],         # List of game mode(s), of the default map pool [control, warfare, offensive]
+            "wildcard_mode": [],       # List of game mode(s), from which a certain number 
+                                            # can be added as a wild card [control, warfare, offensive]
+            "enforced_maps": [],       # List of maps, from which a certain number must always be offered.
+            "blacklist_maps": [],      # List of maps that should not be offered under any circumstances.
+            "exclude_played_maps": 0   # Number of past votes whose maps must not be offered again.
+        }]
+    }]
 
     # ...
 }
@@ -80,42 +83,40 @@
 
 # Adaptive Level Cap
 
-### Description:
+### Description
 
-I have noticed that on some servers simply kick players after seeding because they are below a certain level. I didn't like this behavior, so I developed the adaptive level cap. And this is how it works:
+I have noticed that on some servers simply kick players after seeding because they are below a certain level. I didn't like this behavior, so I developed the adaptive level cap.
+
+#### Key Features
   - After reaching a certain number of players, new players below a certain level are no longer allowed to join the server.
   - Players who are already on the server before this limit is reached remain untouched and can continue to play.
   - Players with VIP status are allowed on the server regardless of their level. (per configuration)
   - Players who have the level 1 bug can access the server. (per configuration)
 
-***
-
-### Example Screenshot:
+### Screenshot
 
 **ToDo**
 
-***
-
-### Configuration:
+### Configuration
 
 > [!TIP]
 > Even if I repeat myself, each function runs independently and can be used separately.
 
-Below you will find an excerpt from the overall configuration, which is reduced to the function of the adaptive level cap.
+Below you will find an excerpt from the overall configuration, which is reduced to the function of the `Adaptive Level Cap`.
 
 ```yml
 {
     # ...
 
     "auto_level": [{
-      "enabled": false,          # enable this feature true / false
-      "dryrun": false,           # run this feature without impact to players
-      "min_level": 50,           # min level which is needed when player count is reached
-      "allow_vips": true,        # VIPs independently of their level can join
-      "player_count": 60,        # adaptive level cap will be enforced when player count is reached
-      "levelbug_enabled": true,  # player with with level 1 can join the server
-      "kick_message":            # Your message which is displayed to the player -> {min_level} will be replaced by configuered level
-                      "Your level is below {min_level} or you don't own a VIP seat. This server has an adaptive level cap."
+        "enabled": false,          # enable this feature true / false
+        "dryrun": false,           # run this feature without impact to players
+        "min_level": 50,           # min level which is needed when player count is reached
+        "allow_vips": true,        # VIPs independently of their level can join
+        "player_count": 60,        # adaptive level cap will be enforced when player count is reached
+        "levelbug_enabled": true,  # player with with level 1 can join the server
+                                   # Your message which is displayed to the player -> {min_level} will be replaced by configuered level
+        "kick_message": "Your level is below {min_level} or you don't own a VIP seat. This server has an adaptive level cap."
 
     # ...
 }
@@ -124,24 +125,53 @@ Below you will find an excerpt from the overall configuration, which is reduced 
 
 ***
 
-### Server Balance
-- Display of the balance of both sides.
-  - Comparison of the players score in relation to level cluster
-  - Level clusters are configurable
-  - A level cluster receives a certain combat value, which is included in a higher-level balance calculation.
+# Server Balance
 
-#### Example:
-<div style="text-align: left; margin-left: 50px">
-  <img src="Assets/serer_balance.png" alt="Logo" width="250">
+### Description
+
+#### Key Features
+- Display of the balance of both sides.
+- Comparison of the players score in relation to level cluster
+- Level clusters are configurable
+- A level cluster receives a certain combat value, which is included in a higher-level balance calculation.
+
+#### Screenshot
+
+<div style="display: flex; justify-content: center;">
+  <img src="https://github.com/Gryhon/hll_discord_utils/blob/public/Assets/serer_balance.png" alt="Server Balance" width="400">
 </div>
+
+### Configuration:
+
+> [!TIP]
+> Even if I repeat myself, each function runs independently and can be used separately.
+
+Below you will find an excerpt from the overall configuration, which is reduced to the function of the `Server Balance`.
+
+```yml
+{
+    # ...
+
+   "server_balance": [{
+        "enabled": false,                                           # enable this feature true / false
+        "level_categories": [10, 25, 50, 100, 150, 200, 250],       # A group of related levels that should be evaluated with a combat value 
+        "combat_weights": [0.1, 0.25, 0.25, 0.5, 1, 1, 1, 1.25],    # combat score of the corresponding goups
+        "webhook": ""                                               # url to your discord webhook
+
+    # ...
+}
+```
+[Jump to the top](https://github.com/Gryhon/hll_discord_utils/wiki/Features)
 
 ***
 
 # Server Status
 
-### Description:
+### Description
 
-With the help of this feature, basic information about your server is displayed, such as:
+With the help of this feature, basic information about your server is displayed
+
+#### Key Features
   - Display of the current map
   - Display of the next map
   - Amount of player on both sides
@@ -149,28 +179,26 @@ With the help of this feature, basic information about your server is displayed,
   - Time Remaining
   - Sector control
 
-### Example Screenshot:
+### Screenshot
 
 <div style="display: flex; justify-content: center;">
-  <img src="https://github.com/Gryhon/hll_discord_utils/blob/public/Assets/server_status.png" alt="Logo" width="400">
+  <img src="https://github.com/Gryhon/hll_discord_utils/blob/public/Assets/server_status.png" alt="Server Startus" width="400">
 </div>
 
-***
-
-### Configuration:
+### Configuration
 
 > [!TIP]
 > Even if I repeat myself, each function runs independently and can be used separately.
 
-Below you will find an excerpt from the overall configuration, which is reduced to the function of the server status.
+Below you will find an excerpt from the overall configuration, which is reduced to the function of the `server status`.
 
 ```yml
 {
     # ...
 
     "server_status": [{
-      "enabled": false,    # enable this feature true / false
-      "webhook": ""        # url to your discord webhook
+        "enabled": false,    # enable this feature true / false
+        "webhook": ""        # url to your discord webhook
     }]
 
     # ...
@@ -178,58 +206,69 @@ Below you will find an excerpt from the overall configuration, which is reduced 
 ```
 [Jump to the top](https://github.com/Gryhon/hll_discord_utils/wiki/Features)
 
-# Map Rotation
-- Display of the current map rotation
-
 ***
 
-### Example Screenshot:
+# Map Rotation
 
-<div style="text-align: left; margin-left: 50px">
-  <img src="Assets/map_rotation.png" alt="Logo" width="250">
+### Description
+
+#### Keyfeatures
+  - Display of the current map rotation
+
+### Screenshot
+
+<div style="display: flex; justify-content: center;">
+  <img src="https://github.com/Gryhon/hll_discord_utils/blob/public/Assets/map_rotation.png" alt="Map Rotation" width="250">
 </div>
 
-### Configuration:
+### Configuration
 
 > [!TIP]
 > Even if I repeat myself, each function runs independently and can be used separately.
 
-Below you will find an excerpt from the overall configuration, which is reduced to the function of the server status.
+Below you will find an excerpt from the overall configuration, which is reduced to the function of the `Map Rotation`.
+
+```yml
+{
+    # ...
+
+    "map_rotation": [{
+        "enabled": false,    # enable this feature true / false
+        "webhook": ""        # url to your discord webhook
+    }]
+
+    # ...
+}
+```
 
 [Jump to the top](https://github.com/Gryhon/hll_discord_utils/wiki/Features)
 
 ***
 
+# Comfort
 
-# Comfort Functions
+### Description
 
-- I would like to address a message to one fraction or both fractions. The existing function is too cumbersome for me.
-  - You can send a broadcast message to one or both fractions with predifined messages like `Please balance the server` or `Server will be closed after this game`.
-  - Additionally it is possible to send free text.
-- For artillery player I added a mil calculator.
-
-***
-
-### Example Screenshot:
-
-<div style="text-align: left; margin-left: 50px">
-  <img src="Assets/broadcast_message.png" alt="Logo" width="400">
-</div>
-
-### Example for mil calculator:
-<div style="display: flex; justify-content: space-around; align-items: center;">
-  <img src="Assets/mil_calculator_fraction.png" alt="Logo" width="400">
-  <img src="Assets/mil_calculator_result.png" alt="Logo" width="400">
-</div>
+#### Key eatures
+  - I would like to address a message to one fraction or both fractions. The existing function is too cumbersome for me.
+    - You can send a broadcast message to one or both fractions with predifined messages like `Please balance the server` or `Server will be closed after this game`.
+    - Additionally it is possible to send free text.
+  - For artillery player I added a mil calculator.
 
 ***
 
-### Configuration:
+### Screenshot
+
+<div style="display: flex; justify-content: center;">
+  <img src="https://github.com/Gryhon/hll_discord_utils/blob/public/Assets/broadcast_message.png" alt="Logo" width="400">
+</div>
+
+### Configuration
 
 > [!TIP]
 > Even if I repeat myself, each function runs independently and can be used separately.
 
-Below you will find an excerpt from the overall configuration, which is reduced to the function of the server status.
+Below you will find an excerpt from the overall configuration, which is reduced to the function of the `Comfort`.
 
 [Jump to the top](https://github.com/Gryhon/hll_discord_utils/wiki/Features)
 
@@ -237,24 +276,21 @@ Below you will find an excerpt from the overall configuration, which is reduced 
 
 # Artillery Calculator
 
-### Description:
-### Key features:
-- provides a discord command to perform a meter to MIL calculation in a discord thread
-- all fractions are supported
+### Description
 
-### Enhanced features:
-- Presentation o an in-game meter <-> MIL table related to the current entered distance<br> :point_right: **Feature:** `Player registration` is needed :point_left:
+#### Key features
+  - provides a discord command to perform a meter to MIL calculation in a discord thread
+  - all fractions are supported
+
+#### Enhanced features
+  - Presentation o an in-game meter <-> MIL table related to the current entered distance<br> :point_right: `Player registration` is needed :point_left:
 
 > [!Important] 
 > `Player registration` feature might be necessary!
 
-***
+### Screenshot
 
-### Example Screenshot:
-
-ToDo
-
-***
+<ToDo>
 
 ### Configuration:
 
@@ -268,10 +304,10 @@ Below you will find an excerpt from the overall configuration, which is reduced 
 {
     # ...
 
-      "artillery_calculator": [{
-         "enabled": false,            # enable this feature true / false
-         "interval": 100,             # Interval to be used for calculating the in-game table. 
-         "in_game_messages": true     # enable in-game messages (showing the calculated table)
+        "artillery_calculator": [{
+            "enabled": false,            # enable this feature true / false
+            "interval": 100,             # Interval to be used for calculating the in-game table. 
+            "in_game_messages": true     # enable in-game messages (showing the calculated table)
       }]
 
     # ...
@@ -284,22 +320,21 @@ Below you will find an excerpt from the overall configuration, which is reduced 
 
 # Player Registration
 
-### Description:
+### Description
 
-#### Key Features: 
+#### Key Features
   - Connect the Discord user with the T17 account
   - (optional) Generate an in-game message for player validation. 
     - Enter the provided number in Discord to complete the registration.
 
-***
+### Screenshot:
 
-### Example Screenshot:
-
-ToDo
-
-***
+<ToDo>
 
 ### Configuration:
+
+> [!TIP]
+> Even if I repeat myself, each function runs independently and can be used separately. <br>
 
 Below you will find an excerpt from the overall configuration, which is reduced to the function of the `Player registration`.
 
@@ -307,9 +342,9 @@ Below you will find an excerpt from the overall configuration, which is reduced 
 {
     # ...
 
-      "register_player": [{
-        "enabled": false,         # enable this feature true / false
-        "verify_ingame": false   # enable the in-game validation
+        "register_player": [{
+            "enabled": false,         # enable this feature true / false
+            "verify_ingame": false   # enable the in-game validation
       }]
 
     # ...
@@ -336,13 +371,13 @@ Make sure to replace the role_id and channel_id values with your Discord server'
 
 ***
 
-### Example Screenshot:
+### Screenshot
 
 ToDo
 
 ***
 
-### Configuration:
+### Configuration
 
 > [!TIP]
 > Even if I repeat myself, each function runs independently and can be used separately.
