@@ -5,6 +5,7 @@
 > [!Note] 
 > The main reason for developing this tool set is, to provide the `"map vote function"` for console players.
 
+### Key features:
 - A random selection of maps will be created and made available as a poll in a Discord channel.
 - The random generator can be controlled within limits.
   - You can determine which type of maps should be played (e.g. warfare, control, offensive).
@@ -13,12 +14,17 @@
   - You can determine how many maps from a certain pool should always be offered. This is particularly interesting if there is a new map that you would like to play more often.
   - It is also possible to select a number of maps from a wildcard list. (e.g. control or offensive). These are offered in addition to the previously selected cards.
   - It is configurable from what number of players, the vote is available and when with how many players it is deactivated. This hysteresis avoids toggling the vote function.
-- As a player, you can register so that you do not receive any further reminders in the game after the election.
+
   - The interval at which a reminder is sent to the players can be set.
-- There is also a Dry Run function that allows you to try out the function without involving all players in the game.
+
 - The intermediate vote result is presented as a message in the game
-- If you need or want to restart the docker container, it has no effect on the existing choice. When the container is restarted, the existing choice is evaluated and used.
+
 - You can pause and resume the election with a discord command. This could be usefull, if you are prepare a clan ware and you would like to pause the vote function during the cw.
+
+### Enhanced features:
+- As a player, you can register so that you do not receive any further reminders in the game after the election. :point_right: Player registration is needed 👈 :
+- If you need or want to restart the docker container, it has no effect on the existing choice. When the container is restarted, the existing choice is evaluated and used.
+- There is also a Dry Run function that allows you to try out the function without involving all players in the game.
 
 > [!Important] 
 > To hide player related in game messages, the player register module must be activated!
