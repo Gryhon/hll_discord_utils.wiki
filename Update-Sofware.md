@@ -14,4 +14,6 @@ sudo git checkout v1.1.0
 # check that you are on the correct release by using the following command
 sudo git branch 
 
+sudo docker compose up -d
+
 ```
