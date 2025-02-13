@@ -1,3 +1,77 @@
+# Vote Map
+
+### Description:
+
+The main reason for developing this tool set is to provide the map vote function for console players. 
+
+- A random selection of maps will be created and made available as a poll in a Discord channel.
+- The random generator can be controlled within limits.
+  - You can determine which type of cards should be played (e.g. warfare, control, offensive).
+  - You can determine how many day or night maps should be offered
+  - You can create a blacklist of maps that should not be offered under any circumstances.
+  - You can determine how many maps from a certain pool should always be offered. This is particularly interesting if there is a new map that you would like to play more often.
+  - It is also possible to select a number of maps from a wildcard list. (e.g. control or offensive). These are offered in addition to the previously selected cards.
+  - It is configurable from what number of players, the vote is available and when with how many players it is deactivated. This hysteresis avoids toggling the vote function.
+- As a player, you can register so that you do not receive any further reminders in the game after the election.
+  - The interval at which a reminder is sent to the players can be set.
+- There is also a Dry Run function that allows you to try out the function without involving all players in the game.
+- The intermediate vote result is presented as a message in the game
+- If you need or want to restart the docker container, it has no effect on the existing choice. When the container is restarted, the existing choice is evaluated and used.
+- You can pause and resume the election with a discord command. This could be usefull, if you are prepare a clan ware and you would like to pause the vote function during the cw.
+
+> [!Important] 
+> To hide player related in game messages, the player register module must be activated!
+
+***
+
+### Example Screenshot:
+
+<div style="display: flex; justify-content: space-around; align-items: center;">
+  <img src="https://github.com/Gryhon/hll_discord_utils/blob/public/Assets/discord_vote.png" alt="Logo" width="250">
+  <img src="https://github.com/Gryhon/hll_discord_utils/blob/public/Assets/ingame_vote_start.png" alt="Logo" width="250">
+  <img src="https://github.com/Gryhon/hll_discord_utils/blob/public/Assets/ingame_vote_now.png" alt="Logo" width="250">
+</div>
+
+***
+
+### Configuration:
+
+> [!TIP]
+> Even if I repeat myself, each function runs independently and can be used separately.<br>
+> --> _For using enhanced features dependencies might be necessary._ <--
+
+```yml
+{
+    # ...
+
+     "map_vote": [{
+                "enabled": false,
+                "dryrun": false,
+                "activate_vote": 1,
+                "dectivate_vote": 0,
+                "vote_channel_id": 0,
+                "reminder": 20,
+                "stealth_vote": false,
+                "max_reminders_per_game": 0,
+                "vote_header": "Vote for the nextmap on <your discord>",
+                "map_pool": [{
+                    "day": 0,
+                    "night": 0,
+                    "wildcard": 0,
+                    "enforce": 0,
+                    "battle_mode": [],
+                    "wildcard_mode": [],
+                    "enforced_maps": [],
+                    "blacklist_maps": [],
+                    "exclude_played_maps": 0
+                }]
+
+    # ...
+}
+```
+
+[Jump to the top](https://github.com/Gryhon/hll_discord_utils/wiki/Features)
+
 # Adaptive Level Cap
 
 ### Description:
