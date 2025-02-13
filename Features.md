@@ -23,7 +23,7 @@
 
 ### Enhanced features:
 - As a player, you can register so that you do not receive any further reminders in the game after the election.<br> :point_right: **Feature:** `Player registration` is needed :point_left:
-- If you need or want to restart the docker container, it has no effect on the existing choice. When the container is restarted, the existing choice is evaluated and used.
+- If you need or want to restart the docker container, it has no effect on the existing vote. When the container is restarted, the existing vote is evaluated and will be used.
 - There is also a Dry Run function that allows you to try out the function without involving all players in the game.
 
 > [!Important] 
