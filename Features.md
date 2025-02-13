@@ -48,7 +48,7 @@
 
 > [!TIP]
 > Even if I repeat myself, each function runs independently and can be used separately.<br>
-> --> _For using enhanced features, dependencies might be necessary._ <--
+> --> _For using enhanced features, `Player registration` module might be necessary!_ <--
 
 ```yml
 {
