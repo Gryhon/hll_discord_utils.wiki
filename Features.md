@@ -228,6 +228,47 @@ Below you will find an excerpt from the overall configuration, which is reduced 
 
 # Artillery Calculator
 
+### Description:
+### Key features:
+- provides a discord command to perform a meter to MIL calculation in a discord thread
+- all fractions are supported
+
+### Enhanced features:
+- In-game meter <-> MIL table can be displayed<br> :point_right: **Feature:** `Player registration` is needed :point_left:
+
+> [!Important] 
+> `Player registration` feature might be necessary!
+
+***
+
+### Example Screenshot:
+
+ToDo
+
+***
+
+### Configuration:
+
+> [!TIP]
+> Even if I repeat myself, each function runs independently and can be used separately. <br>
+> --> _For using enhanced features, `Player registration` feature might be necessary!_ <--
+
+Below you will find an excerpt from the overall configuration, which is reduced to the function of the `Artillery Calculator`.
+
+```yml
+{
+    # ...
+      "artillery_calculator": [{
+         "enabled": false,            # enable this feature true / false
+         "interval": 100,             # Interval to be used for calculating the in-game table. 
+         "in_game_messages": true     # enable in-game messages (showing the calculated table)
+      }]
+    # ...
+}
+```
+
+[Jump to the top](https://github.com/Gryhon/hll_discord_utils/wiki/Features)
+
 
 # Name Change Registration _(under construction)_ :bangbang:
 
