@@ -21,4 +21,4 @@
   - [Useful commands]()
 
 - Update Software
-  - [v1.0.0 -> v1.1.0] (https://github.com/Gryhon/hll_discord_utils/wiki/Update-Sofware#update-from---v100-to-v110)
+  - [v1.0.0 -> v1.1.0](https://github.com/Gryhon/hll_discord_utils/wiki/Update-Sofware#update-from---v100-to-v110)
