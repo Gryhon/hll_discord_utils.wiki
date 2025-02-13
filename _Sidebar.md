@@ -7,7 +7,7 @@
   - [Adaptive Level Cap](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#adaptive-level-cap)
   - [Server Balance](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#server-balance)
   - [Server Status](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#Server-Status)
-  - [Map Rotation]()
+  - [Map Rotation](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#map-rotation)
   - [Artillery Calculator](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#artillery-calculator)
   - [Comfort Functions]()
 
