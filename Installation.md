@@ -201,3 +201,69 @@ Create a seperate CRCON user. All messages send by the Bot will be in the audit 
 ```
 
 [Jump to the top](https://github.com/Gryhon/hll_discord_utils/wiki/Installation)
+
+***
+
+### 5. Start the docker container
+
+> [!Note]
+> To make it easier to track software errors, this log information is not only displayed in the docker console,
+> but also written to the folder as a log file. A maximum of seven days is recorded. One log file is created per day.
+
+To run this command you have to be in the corresponding folder
+``` shell
+sudo docker compose up -d # starts the container as daemon
+```
+[Jump to the top](https://github.com/Gryhon/hll_discord_utils/wiki/Installation)
+
+***
+
+### 6. Update the the repository
+
+Stop the docker container. To run this command you have to be in the corresponding folder
+``` shell
+sudo docker compose down
+```
+
+Get the new software and checkput the current release version
+```shell
+sudo git pull
+sudo git fetch --tags
+sudo git checkout <version>
+sudo git branch               # verify that you are on the correct branch 
+```
+
+``` shell
+sudo docker compose up -d # starts the container as deamon
+```
+
+[Jump to the top](https://github.com/Gryhon/hll_discord_utils/wiki/Installation)
+
+***
+
+### 7. Useful commands
+
+Show log information in docker:
+``` shell
+sudo docker compose logs -f
+```
+The following command used to remove unused Docker resources and free up disk space.
+- removes all stopped containers
+- removes all unused networks
+- removes all dangling images
+- removes all build caches
+
+``` shell
+sudo docker system prune -a
+```
+
+Show log information from current log file:
+``` shell
+sudo tail -n 100 -f <logfile>
+
+# or more enhanced
+
+tail -n 2000 -F <logfile> | grep --color=always -E 'Level: [1-4][0-9] |Level: [1-9] |Level: None |VIP: True|session has been invalidated|RESUMED|ERROR|$' 
+```
+
+[Jump to the top](https://github.com/Gryhon/hll_discord_utils/wiki/Installation)
