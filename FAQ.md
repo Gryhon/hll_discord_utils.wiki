@@ -7,7 +7,7 @@ A: Please check your configuration of the `Map Vote` feature. You are using a ma
 
 #### Q: I have found this `ERROR lib.utils Error: 502` followed by `<head><title>502 Bad Gateway</title></head>`in the logfile
 
-A: Add your VPS IP address in the local `hosts` file to avoid the usage of an extarnal DNS. 
+A: Add your VPS IP address in the local `hosts` file to avoid the usage of an external DNS. 
 
 ***
 
