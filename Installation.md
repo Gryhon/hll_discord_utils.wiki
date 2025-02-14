@@ -1,4 +1,4 @@
-## Installation
+# Installation
 
 > [!Important]
 > Currently there are no means in the bot to limit the access to the discord comands by code. YOU HAVE TO LIMIT THE ACCESS BY ROLES AND RULES!
