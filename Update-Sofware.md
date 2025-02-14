@@ -26,5 +26,26 @@ sudo git branch
 sudo docker compose up -d
 
 ```
-
 Read the Change History! [v1.1.0](https://github.com/Gryhon/hll_discord_utils/releases)
+
+***
+
+# Update from -> v1.1.0 to v1.1.1
+
+```shell
+sudo docker compose down
+
+sudo git pull
+sudo git fetch --tags
+sudo git checkout v1.1.1
+
+# check that you are on the correct release by using the following command
+sudo git branch 
+
+sudo docker compose up -d
+
+```
+
+Read the Change History! [v1.1.1](https://github.com/Gryhon/hll_discord_utils/releases)
+
+***
