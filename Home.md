@@ -25,4 +25,21 @@ CRCON is mainly designed and developed for PC gamers. For example, it is not pos
 > Each feature (module) runs independently and can be used separately.<br>
 > --> _For using enhanced features, dependencies between the moduls might be necessary._ <--
 
+***
+
+### Links
+- [Feature - Wiki](https://github.com/Gryhon/hll_discord_utils/wiki/Installation)
+  - [Map Vote](https://github.com/Gryhon/hll_discord_utils/wiki/Features#vote-map)
+  - [Adaptive Level Cap](https://github.com/Gryhon/hll_discord_utils/wiki/Features#adaptive-level-cap)
+  - [Server Balance](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#server-balance)
+  - [Server Status](https://github.com/Gryhon/hll_discord_utils/wiki/Features#server-status)
+  - [Map Rotation](https://github.com/Gryhon/hll_discord_utils/wiki/Features#map-rotation)
+  - [Comfort](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#comfort-functions)
+  - [Artillery Calculator](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#artillery-calculator)
+  - [Player Registration](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#player-registration)
+- [Installation](https://github.com/Gryhon/hll_discord_utils/wiki/Installation)
+- [Update your software](https://github.com/Gryhon/hll_discord_utils/wiki/Update-Sofware)
+  - [Update from v1.0.0 to v1.1.0](https://github.com/Gryhon/hll_discord_utils/wiki/Update-Sofware#update-from---v100-to-v110)
+- [FAQ](https://github.com/Gryhon/hll_discord_utils/wiki/FAQ)
+
 
