@@ -9,6 +9,7 @@
   - [Server Status](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#Server-Status)
   - [Map Rotation](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#map-rotation)
   - [Artillery Calculator](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#artillery-calculator)
+  - [Player Registration](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#player-registration)
   - [Comfort Functions]()
 
 - Installation
