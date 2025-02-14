@@ -12,10 +12,10 @@
   - [Comfort Functions]()
 
 - Installation
-  - [Limitation]()
-  - [Precondition]()
-  - [Get hll_dicord_utils]()
-  - [Config file]()
+  - [Limitation](https://github.com/Gryhon/hll_discord_utils/wiki/Installation#installation)
+  - [Precondition](https://github.com/Gryhon/hll_discord_utils/wiki/Installation#2-precondition)
+  - [Get hll_dicord_utils](https://github.com/Gryhon/hll_discord_utils/wiki/Installation#3-get-the-hll_discord_utils-from-github)
+  - [Config file](https://github.com/Gryhon/hll_discord_utils/wiki/Installation#4-edit-the-config-file)
   - [Start Docker container]()
   - [Update the repository]()
   - [Useful commands]()
