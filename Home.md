@@ -28,18 +28,32 @@ CRCON is mainly designed and developed for PC gamers. For example, it is not pos
 ***
 
 ### Links
-- [Feature - Wiki](https://github.com/Gryhon/hll_discord_utils/wiki/Installation)
+**Content**
+
+[Home](https://github.com/Gryhon/hll_discord_utils/wiki)
+
+- [Features](https://github.com/Gryhon/hll_discord_utils/wiki/Features)
   - [Map Vote](https://github.com/Gryhon/hll_discord_utils/wiki/Features#vote-map)
-  - [Adaptive Level Cap](https://github.com/Gryhon/hll_discord_utils/wiki/Features#adaptive-level-cap)
+  - [Adaptive Level Cap](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#adaptive-level-cap)
   - [Server Balance](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#server-balance)
-  - [Server Status](https://github.com/Gryhon/hll_discord_utils/wiki/Features#server-status)
-  - [Map Rotation](https://github.com/Gryhon/hll_discord_utils/wiki/Features#map-rotation)
-  - [Comfort](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#comfort-functions)
+  - [Server Status](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#Server-Status)
+  - [Map Rotation](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#map-rotation)
+  - [Comfort](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#comfort)
   - [Artillery Calculator](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#artillery-calculator)
   - [Player Registration](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#player-registration)
+
 - [Installation](https://github.com/Gryhon/hll_discord_utils/wiki/Installation)
-- [Update your software](https://github.com/Gryhon/hll_discord_utils/wiki/Update-Sofware)
-  - [Update from v1.0.0 to v1.1.0](https://github.com/Gryhon/hll_discord_utils/wiki/Update-Sofware#update-from---v100-to-v110)
+  - [Limitation](https://github.com/Gryhon/hll_discord_utils/wiki/Installation#installation)
+  - [Precondition](https://github.com/Gryhon/hll_discord_utils/wiki/Installation#2-precondition)
+  - [Get hll_dicord_utils](https://github.com/Gryhon/hll_discord_utils/wiki/Installation#4-get-the-hll_discord_utils-from-github)
+  - [Config file](https://github.com/Gryhon/hll_discord_utils/wiki/Installation#5-edit-the-config-file)
+  - [Start Docker container](https://github.com/Gryhon/hll_discord_utils/wiki/Installation#5-start-the-docker-container)
+  - [Update the repository](https://github.com/Gryhon/hll_discord_utils/wiki/Installation#6-update-the-the-repository)
+  - [Useful commands](https://github.com/Gryhon/hll_discord_utils/wiki/Installation#7-useful-commands)
+
+- [Update Software](https://github.com/Gryhon/hll_discord_utils/wiki/Update-Sofware)
+  - [v1.0.0 -> v1.1.0](https://github.com/Gryhon/hll_discord_utils/wiki/Update-Sofware#update-from---v100-to-v110)
+
 - [FAQ](https://github.com/Gryhon/hll_discord_utils/wiki/FAQ)
 
 
