@@ -62,6 +62,6 @@ sudo docker compose up -d
 
 ```
 
-Read the Change History! [v1.1.1](https://github.com/Gryhon/hll_discord_utils/releases)
+Read the Change History! [v1.1.2](https://github.com/Gryhon/hll_discord_utils/releases)
 
 ***
