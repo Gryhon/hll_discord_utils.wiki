@@ -78,6 +78,20 @@ sudo docker compose up -d
 
 ```
 
-Read the Change History! [v1.1.3](https://github.com/Gryhon/hll_discord_utils/releases)
+```shell
+sudo docker compose down
+
+sudo git pull
+sudo git fetch --tags
+sudo git checkout v1.1.4
+
+# check that you are on the correct release by using the following command
+sudo git branch
+
+sudo docker compose up -d
+
+```
+
+Read the Change History! (https://github.com/Gryhon/hll_discord_utils/releases)
 
 ***
