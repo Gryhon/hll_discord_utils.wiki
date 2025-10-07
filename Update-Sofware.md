@@ -78,12 +78,30 @@ sudo docker compose up -d
 
 ```
 
+# Update from -> v1.1.3 to v1.1.4
+
 ```shell
 sudo docker compose down
 
 sudo git pull
 sudo git fetch --tags
 sudo git checkout v1.1.4
+
+# check that you are on the correct release by using the following command
+sudo git branch
+
+sudo docker compose up -d
+
+```
+
+# Update from -> v1.1.4 to v1.1.5
+
+```shell
+sudo docker compose down
+
+sudo git pull
+sudo git fetch --tags
+sudo git checkout v1.1.5
 
 # check that you are on the correct release by using the following command
 sudo git branch
