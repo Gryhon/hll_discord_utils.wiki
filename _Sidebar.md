@@ -4,7 +4,7 @@
 
 - [Features](https://github.com/Gryhon/hll_discord_utils/wiki/Features)
   - [Map Vote](https://github.com/Gryhon/hll_discord_utils/wiki/Features#vote-map)
-  - [Discord User Commands](https://github.com/Gryhon/hll_discord_utils/wiki/Features#Discord-User-Commands
+  - [Discord User Commands](https://github.com/Gryhon/hll_discord_utils/wiki/Features#Discord-User-Commands)
   - [Adaptive Level Cap](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#adaptive-level-cap)
   - [Server Balance](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#server-balance)
   - [Server Status](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#Server-Status)
