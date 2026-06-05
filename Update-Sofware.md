@@ -110,6 +110,25 @@ sudo docker compose up -d
 
 ```
 
+# Update from -> v1.1.5 to v1.2.0
+
+> [!Note]
+> In this update, the configuration will be updated automatically. The program automatically creates a backup. Nevertheless, please verify that all settings have been applied correctly.
+
+```shell
+sudo docker compose down
+
+sudo git pull
+sudo git fetch --tags
+sudo git checkout v1.2.0
+
+# check that you are on the correct release by using the following command
+sudo git branch
+
+sudo docker compose up -d
+
+```
+
 Read the Change History! (https://github.com/Gryhon/hll_discord_utils/releases)
 
 ***
