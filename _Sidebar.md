@@ -6,6 +6,7 @@
   - [Map Vote](https://github.com/Gryhon/hll_discord_utils/wiki/Features#vote-map)
   - [Discord User Commands](https://github.com/Gryhon/hll_discord_utils/wiki/Features#Discord-User-Commands)
   - [VIP Management](https://github.com/Gryhon/hll_discord_utils/wiki/Features#VIP-Management)
+  - [Inappropriate Name Detection](https://github.com/Gryhon/hll_discord_utils/wiki/Features#Inappropriate-Name-Detection)
   - [Adaptive Level Cap](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#adaptive-level-cap)
   - [Server Balance](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#server-balance)
   - [Server Status](https://github.com/Gryhon/hll_discord_utils/wiki/Features/#Server-Status)
