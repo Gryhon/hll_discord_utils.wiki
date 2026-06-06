@@ -75,8 +75,8 @@ The software is intended to run in a Docker container. I recommend that you run 
     - Manage Threads
     - Send Messages in Threads
     - Read Message History
-    - Embedded Links
-    - Attach Files
+    - Embedded Links **_(new)_**
+    - Attach Files **_(new)_**
   - Take the generated link and open it in a new window to install
 - Get your Guild ID (Discord Server ID)
   - In Discord go to *Settings → Advanced* and enable **Developer Mode**
