@@ -18,6 +18,7 @@
 - [Installation](https://github.com/Gryhon/hll_discord_utils/wiki/Installation)
   - [Limitation](https://github.com/Gryhon/hll_discord_utils/wiki/Installation#installation)
   - [Precondition](https://github.com/Gryhon/hll_discord_utils/wiki/Installation#2-precondition)
+  - [iscord Setup](https://github.com/Gryhon/hll_discord_utils/wiki/Installation#3-Discord-Setup
   - [Get hll_dicord_utils](https://github.com/Gryhon/hll_discord_utils/wiki/Installation#4-get-the-hll_discord_utils-from-github)
   - [Config file](https://github.com/Gryhon/hll_discord_utils/wiki/Installation#5-edit-the-config-file)
   - [Start Docker container](https://github.com/Gryhon/hll_discord_utils/wiki/Installation#5-start-the-docker-container)
