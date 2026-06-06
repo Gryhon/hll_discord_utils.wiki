@@ -111,7 +111,8 @@ sudo docker compose up -d
 ```
 
 # Update from -> v1.1.5 to v2.0.0
-
+> [!Caution]
+> Be aware, two additional bot permissions need to be granted.
 > [!Note]
 > In this update, the configuration will be updated automatically. The program automatically creates a backup. Nevertheless, please verify that all settings have been applied correctly.
 
